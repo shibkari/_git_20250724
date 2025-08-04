@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="container">
+      <nav class="navbar">
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="../index.html"><img src="../img/portal_logo.png" alt="Logo" title="Логотип"
+                width="100"></a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="../index.html">Головна</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="articles.html">Статті</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="catalog.html">Каталог</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="gallery.html">Галерея</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="contacts.html">Контакти</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="page-nav.html">Навігація</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="registration.html">Реєстрація</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="bg-image"></div>
+  <div class="overlay"></div>
+  <main class="main">
+    <div class="container inner">
+      <section>
+        <h1>Контакти</h1>
+
+        <div>
+          <div class="center">
+            <div>
+              <h2>Адреса</h2>
+              <p>м. Дніпро</p>
+              <p>вулиця Робоча, 17</p>
+              <p>Дніпро, Дніпропетровська область, 49000</p>
+            </div>
+          </div>
+
+          <div>
+            <h2>Як дістатися</h2>
+            <iframe width="560" height="315"
+              src="https://www.google.com/maps/embed?pb=!3m2!1suk!2sua!4v1752870866940!5m2!1suk!2sua!6m8!1m7!1s8bIC120oq3jl4qfhLpX1dQ!2m2!1d48.4639159119435!2d35.00951071084025!3f115.82847!4f0!5f0.7820865974627469"
+              style="border:0;" allowfullscreen>
+            </iframe>
+          </div>
+          <hr>
+
+          <div>
+            <h2 class="center">Зворотній зв'язок</h2>
+            <form action="https://tests.fomenko.top/echo/index.php" method="get">
+              <fieldset>
+                <legend>Контактні дані</legend>
+                <div class="form-group">
+                  <label for="name">Ім'я:</label>
+                  <input autofocus id="name" name="name" placeholder="Введіть ім'я" type="text">
+                </div>
+
+                <div class="form-group">
+                  <label for="tel">Телефон:</label>
+                  <input id="tel" name="tel" pattern="+380-[0-9]{2}-[0-9]{2}-[0-9]{3}-[0-9]{2}"
+                    placeholder="+380-XX-XX-XXX-XX" type="tel">
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email:</label>
+                  <input id="email" name="email" placeholder="e-mail" type="email">
+                </div>
+
+                <div class="form-group">
+                  <label for="text">Питання:</label>
+                  <textarea cols="50" id="text" name="question" placeholder="Задайте нам своє питання"
+                    rows="8"></textarea>
+                </div>
+              </fieldset>
+              <div class="btn-set">
+                <div>
+                  <button type="submit">Відправити</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div class="container footer-inner">
+        <div class="copyright">Anastasia Chupryna&copy;2025</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="container">
+      <nav class="navbar">
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="../index.html"><img src="../img/portal_logo.png" alt="Logo" title="Логотип"
+                width="100"></a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="../index.html">Головна</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="articles.html">Статті</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="catalog.html">Каталог</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="gallery.html">Галерея</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="contacts.html">Контакти</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="page-nav.html">Навігація</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="registration.html">Реєстрація</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="bg-image"></div>
+  <div class="overlay"></div>
+  <main class="main">
+    <div class="container inner">
+      <section>
+
+        <h1>Реєстрація</h1>
+
+        <form action="https://tests.fomenko.top/echo/index.php" method="post" enctype="multipart/form-data">
+          <fieldset>
+
+            <div class="form-group">
+              <label for="login">Фамілія, Ім'я, По батькові&nbsp;</label>
+              <input id="login" class="capitalized" required name="login" minlength="3" maxlength="50"
+                placeholder="Введіть ПІБ" type="text">
+            </div>
+
+            <div class="form-group">
+              <label for="file">Додати фото&nbsp;</label>
+              <input id="file" name="file" type="file">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Адрес електронної пошти&nbsp;</label>
+              <input id="email" name="email" placeholder="Емейл" type="email">
+            </div>
+
+            <div class="form-group">
+              <label for="password">Пароль&nbsp;</label>
+              <input id="password" name="passw" minlength="5" maxlength="10" placeholder="Пароль" type="password">
+            </div>
+
+            <div class="form-group">
+              <label for="site">Адрес сайта&nbsp;</label>
+              <input id="site" required name="site" value="site.ua" minlength="3" maxlength="10"
+                placeholder="Введіть логін" type="text">
+            </div>
+
+            <div class="form-group">
+              <label for="date">Дата народження&nbsp;</label>
+              <input id="date" name="date" type="date">
+            </div>
+
+            <div class="form-group">
+              <label for="age">Вік:</label>
+              <input id="age" name="age" min="1" max="122" value="25" placeholder="Вік" type="number">
+            </div>
+
+            <p>Вибиріть стать</p>
+            <div class="form-group-sm">
+              <input id="gender-male" type="radio" name="gender" value="male">
+              <label for="gender-male">Чоловічий</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="gender-female" type="radio" name="gender" value="female">
+              <label for="gender-female">Жіночий</label>
+            </div>
+
+            <p>Виберіть улюблену кухню:</p>
+            <div class="form-group-sm">
+              <input id="kit-ua" checked name="kitchen[]" value="ukrainian" type="checkbox">
+              <label for="kit-ua">Українська</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-gr" name="kitchen[]" value="georgian" type="checkbox">
+              <label for="kit-gr">Грузинська</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-it" name="kitchen[]" value="italian" type="checkbox">
+              <label for="kit-it">Італійська</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-fr" name="kitchen[]" value="french" type="checkbox">
+              <label for="kit-fr">Французька</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-us" name="kitchen[]" value="american" type="checkbox">
+              <label for="kit-us">Американська</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-jp" name="kitchen[]" value="japanese" type="checkbox">
+              <label for="kit-jp">Японська</label>
+            </div>
+
+            <div class="form-group-sm">
+              <input id="kit-ch" name="kitchen[]" value="chinese" type="checkbox">
+              <label for="kit-ch">Китайська</label>
+            </div>
+
+            <div class="form-group">
+              <label for="txt">Про себе</label>
+              <textarea placeholder="Введіть інформацію про себе" name="txt" id="txt" cols="20" rows="7"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="btn-set">
+            <div>
+              <button type="submit">Зареєструватися</button>
+            </div>
+
+            <div>
+              <button type="reset">Очистити</button>
+            </div>
+          </div>
+
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div class="container footer-inner">
+        <div class="copyright">Anastasia Chupryna&copy;2025</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
